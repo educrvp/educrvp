@@ -20,7 +20,7 @@
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=7C6BF0&center=true&vCenter=true&width=620&lines=Sistemas+de+Informa%C3%A7%C3%A3o+na+ESAMC;T%C3%A9cnico+de+sobressalentes+na+MGEA;Python%2C+automa%C3%A7%C3%A3o+e+IA+generativa;Sempre+aprendendo+algo+novo"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=7C6BF0&center=true&vCenter=true&width=620&lines=Sistemas+de+Informa%C3%A7%C3%A3o+na+ESAMC;Desenvolvimento+de+software;Python%2C+automa%C3%A7%C3%A3o+e+IA+generativa;Sempre+aprendendo+algo+novo"
     alt="typing"
   />
 </div>
@@ -29,9 +29,9 @@
 
 ## Sobre mim
 
-Sou o Eduardo, estudante de **Sistemas de Informação na ESAMC**, com foco em desenvolvimento de software.
+Sou o Eduardo, estudante de **Sistemas de Informação na ESAMC** e **desenvolvedor em formação**, com foco em desenvolvimento de software.
 
-Atuo como **técnico de sobressalentes na MGEA Engenharia Industrial**, onde uso Excel no dia a dia e aplico **Python e IA generativa** para automatizar tarefas e ganhar agilidade nos processos.
+No dia a dia, aplico **Python e IA generativa** para automatizar tarefas e ganhar agilidade nos processos.
 
 - 💻 Conhecimento em **Python, C, HTML, CSS, JavaScript e SQL**
 - ⚙️ Automação de processos com **Python e IA generativa**
